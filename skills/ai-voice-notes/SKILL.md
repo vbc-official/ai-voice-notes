@@ -1,15 +1,7 @@
 ---
 name: ai-voice-notes
-description: Turn raw voice transcripts and rambling memos into structured notes, summaries, and tasks. Chuyển bản ghi âm thô thành ghi chú có cấu trúc, tóm tắt và đầu việc.
-metadata:
-  title: "AI Voice Notes"
-  group: "Global Bilingual"
-  target_users: "Creators, Executives, Students / Nhà sáng tạo, Quản lý, Sinh viên"
-  menu_categories:
-    - "Writing"
-    - "Documents"
-    - "Lifestyle"
-  version: "1.0.0"
+description: >-
+  Use when applying AI Voice Notes: Turn raw voice transcripts and rambling memos into structured notes, summaries, and tasks. Chuyển bản ghi âm thô thành ghi chú có cấu trúc, tóm tắt và đầu việc.
 ---
 
 # AI Voice Notes
