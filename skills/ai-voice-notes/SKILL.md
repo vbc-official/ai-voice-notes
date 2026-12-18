@@ -1,7 +1,7 @@
 ---
 name: ai-voice-notes
 description: >-
-  Use when applying AI Voice Notes: Turn raw voice transcripts and rambling memos into structured notes, summaries, and tasks. Chuyển bản ghi âm thô thành ghi chú có cấu trúc, tóm tắt và đầu việc.
+  Use when you need to turn raw voice transcripts and rambling memos into structured notes, summaries, and tasks | Kích hoạt khi cần chuyển bản ghi âm thô thành ghi chú có cấu trúc, tóm tắt và đầu việc.
 ---
 
 # AI Voice Notes
